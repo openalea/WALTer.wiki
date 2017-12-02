@@ -7,7 +7,7 @@
  * 'CARIBU_test' to develop, identify 
  * 'lsystem_cut' to develop the id mapping problem after a modul cut
 
-3. Correct geometry
+3. **Fix geometry**
  * Remove dispensable cylinders (ie. nested sheath) to avoid the computation of potentials infinitesimal triangles
  * Branch Leaf shape taken from ADEL, which can allow truncature of leaves during the growth out of the sheath
  * Set a MVL (minimum visible length) parameter to avoid the computation of infinitesimal shapes (leading to infinitesimal triangles)
