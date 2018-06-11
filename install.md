@@ -2,21 +2,21 @@
 
 ## Conda Installation
 
-Conda is a package manager that can be installed on Linux, Windows, and Mac. If you have not yet installed conda on your computer, follow these instructions:
+[Conda](https://conda.io/docs/user-guide/install/index.html) is a package manager that can be installed on Linux, Windows, and Mac. If you have not yet installed conda on your computer, follow these instructions:
 
-Conda Installation. Follow instructions for Miniconda.
+[Conda Installation](https://conda.io/miniconda.html). Follow instructions for Miniconda.
 
-Conda Download. Use the Python 2.7 based installation.
+[Conda Download](https://conda.io/miniconda.html). Use the Python 2.7 based installation.
 
 ### Windows, Linux, Mac
 
-Create an environment named openalea:
+Create an environment named walter:
 
 `conda create -n walter -c openalea openalea.lpy boost=1.66`
 
-Activate the openalea environment (do not type 'source' on windows):
+Activate the walter environment (do not type 'source' on windows):
 
-`[source] activate openalea`
+`[source] activate walter`
 
 Install the different packages
 
